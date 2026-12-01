@@ -57,8 +57,12 @@ A lightweight, zero-dependency Tunisian Y2K cyber-grunge streetwear e-commerce s
 | `ADMIN_USER_1` / `ADMIN_PASS_1` | Yes | Primary owner login credentials |
 | `ADMIN_USER_2` / `ADMIN_PASS_2` | Optional | Secondary owner login credentials |
 | `ADMIN_SECRET_WORD` | Yes | Shared secret passphrase required for Admin login |
-| `ADMIN_TOKEN_SECRET` | Yes | Random 64-character hex key used to sign session tokens |
+| `ADMIN_TOKEN_SECRET` | Yes | Random 64-character hex key used to sign HttpOnly session cookies |
+| `DATA_ENCRYPTION_KEY` | Recommended | Dedicated 64-character hex key for AES-256-GCM encryption of customer PII & private settings in Upstash Redis (falls back to HKDF-derived key automatically if omitted) |
 | `GEMINI_API_KEY` | Optional | Free Google AI Studio key for human-grade EN/FR/AR fashion auto-translation (works out-of-the-box without it too) |
+| `JAX_API_TOKEN` | Recommended | Your JAX Delivery merchant API token (`core.jax-delivery.com`) for auto-creating parcels and live courier tracking |
+| `JAX_SENDER_NAME` / `JAX_SENDER_PHONE` | Optional | Merchant pickup name & 8-digit phone (can also be set in Admin Settings) |
+| `JAX_PICKUP_GOVERNORATE` / `JAX_PICKUP_ADDRESS` | Optional | Merchant pickup governorate & address (can also be set in Admin Settings) |
 | `GMAIL_SCRIPT_URL` | Recommended | Free Google Apps Script Web App URL (zero SMS, zero domain — sends directly from `obliviousclothingtn@gmail.com`) |
 | `GMAIL_SCRIPT_SECRET` | Optional | Shared secret for your Gmail Apps Script (defaults to `ADMIN_SECRET_WORD` if omitted) |
 | `MAILJET_API_KEY` / `MAILJET_SECRET_KEY` | Optional | Free Mailjet REST API keys (200 emails/day) |
