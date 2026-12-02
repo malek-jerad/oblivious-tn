@@ -5,8 +5,8 @@ A lightweight, zero-dependency Tunisian Y2K cyber-grunge streetwear e-commerce s
 ## Features
 
 - **Trilingual Storefront (`EN` / `FR` / `عربي`):** Complete English, French, and natural Arabic localization with automatic RTL layout flipping (`dir="rtl"`).
-- **Cash on Delivery (COD) Checkout:** Nationwide shipping across all 24 Tunisian governorates, 8 DT flat delivery fee, automatic **free delivery on orders over 399 DT** (with a live bag progress bar), optional Instagram handle, optional secondary `+216` phone number, and a shareable Cyber Receipt.
-- **Public Customer Order Tracker:** Customers can look up live order status (`PENDING` → `CONFIRMED` → `SHIPPED` → `DELIVERED`) using their `OBV-XXXX` reference number without exposing any personal information.
+- **Cash on Delivery (COD) Checkout:** Nationwide shipping across all 24 Tunisian governorates, 8 DT flat delivery fee, automatic **free delivery on orders over 299 DT** (with a live bag progress bar), optional Instagram handle, optional secondary `+216` phone number, and a shareable Cyber Receipt.
+- **Public Customer Order Tracker:** Customers can look up live order status (`PENDING` → `CONFIRMED` → `SHIPPED` → `COMPLETED` / `RETURNED` / `CANCELLED`) using their `OBV-XXXX` reference number without exposing any personal information.
 - **Owner Admin Studio (Live CMS):**
   - **Orders & Status:** Search by reference, filter by status, inspect customer/item details, update statuses and internal notes, or delete orders.
   - **Web & Drop Analytics:** Live online visitor count, unique visitors & page views across 24H / 7D / 30D / 1Y / All Time, traffic trend chart, conversion funnel, revenue & AOV, most clicked & top performing articles, traffic sources (Instagram, TikTok, Direct), top categories, governorates, demanded sizes/colors, devices, languages, and peak shopping hour.
@@ -60,7 +60,9 @@ A lightweight, zero-dependency Tunisian Y2K cyber-grunge streetwear e-commerce s
 | `ADMIN_TOKEN_SECRET` | Yes | Random 64-character hex key used to sign HttpOnly session cookies |
 | `DATA_ENCRYPTION_KEY` | Recommended | Dedicated 64-character hex key for AES-256-GCM encryption of customer PII & private settings in Upstash Redis (falls back to HKDF-derived key automatically if omitted) |
 | `GEMINI_API_KEY` | Optional | Free Google AI Studio key for human-grade EN/FR/AR fashion auto-translation (works out-of-the-box without it too) |
-| `JAX_API_TOKEN` | Recommended | Your JAX Delivery merchant API token (`core.jax-delivery.com`) for auto-creating parcels and live courier tracking |
+| `JAX_API_TOKEN` | Recommended | Your JAX Delivery merchant API token (`core.jax-delivery.com`) for auto-creating, syncing, and deleting parcels |
+| `JAX_DELETE_ENDPOINT` | Optional | Custom JAX delete route override if needed (e.g. `DELETE /api/user/colis/delete/{ean}`); auto-discovered & cached by default |
+| `JAX_UPDATE_ENDPOINT` | Optional | Custom JAX update route override if needed (e.g. `PUT /api/user/colis/update/{ean}`); auto-discovered or safely recreated for pending parcels |
 | `JAX_SENDER_NAME` / `JAX_SENDER_PHONE` | Optional | Merchant pickup name & 8-digit phone (can also be set in Admin Settings) |
 | `JAX_PICKUP_GOVERNORATE` / `JAX_PICKUP_ADDRESS` | Optional | Merchant pickup governorate & address (can also be set in Admin Settings) |
 | `GMAIL_SCRIPT_URL` | Recommended | Free Google Apps Script Web App URL (zero SMS, zero domain — sends directly from `obliviousclothingtn@gmail.com`) |
