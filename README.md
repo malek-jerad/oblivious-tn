@@ -6,7 +6,7 @@ A lightweight, zero-dependency Tunisian Y2K cyber-grunge streetwear e-commerce s
 
 - **Trilingual Storefront (`EN` / `FR` / `عربي`):** Complete English, French, and natural Arabic localization with automatic RTL layout flipping (`dir="rtl"`).
 - **Cash on Delivery (COD) Checkout:** Nationwide shipping across all 24 Tunisian governorates, 8 DT flat delivery fee, automatic **free delivery on orders over 299 DT** (with a live bag progress bar), optional Instagram handle, optional secondary `+216` phone number, and a shareable Cyber Receipt.
-- **Public Customer Order Tracker:** Customers can look up live order status (`PENDING` → `CONFIRMED` → `SHIPPED` → `COMPLETED` / `RETURNED` / `CANCELLED`) using their `OBV-XXXX` reference number without exposing any personal information.
+- **Public Customer Order Tracker:** Customers can look up live order status (`PENDING` → `CONFIRMED` → `IN_TRANSIT` → `COMPLETED` / `RETURNED` / `CANCELLED`) using their `OBV-XXXX` reference number without exposing any personal information.
 - **Owner Admin Studio (Live CMS):**
   - **Orders & Status:** Search by reference, filter by status, inspect customer/item details, update statuses and internal notes, or delete orders.
   - **Web & Drop Analytics:** Live online visitor count, unique visitors & page views across 24H / 7D / 30D / 1Y / All Time, traffic trend chart, conversion funnel, revenue & AOV, most clicked & top performing articles, traffic sources (Instagram, TikTok, Direct), top categories, governorates, demanded sizes/colors, devices, languages, and peak shopping hour.
